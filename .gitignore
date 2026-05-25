@@ -1,0 +1,39 @@
+# ---- Environment ----
+.env
+.env.*
+!.env.example
+
+# ---- Secrets / Logs ----
+*.log
+agent_debug.log
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+.venv/
+venv/
+.envrc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- Databases / local state ----
+*.sqlite3
+*.db
+chroma_db/
+
+# ---- Node / frontend ----
+node_modules/
+dist/
+build/
+.frontend-cache/
+
+# ---- IDE ----
+.idea/
+.vscode/
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
